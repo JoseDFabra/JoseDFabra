@@ -22,7 +22,7 @@ Full-stack developer from Medellín, Colombia, with 3+ years building web and mo
 
 ## 🧰 Tech stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Frontend** | <img src="https://skillicons.dev/icons?i=angular,react,ts,js,astro,tailwind,html,css" height="36" alt="Angular, React, TypeScript, JavaScript, Astro, Tailwind, HTML, CSS"/> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nest,nodejs,go,java,spring" height="36" alt="NestJS, Node.js, Go, Java, Spring Boot"/> |
@@ -43,13 +43,6 @@ Full-stack developer from Medellín, Colombia, with 3+ years building web and mo
 | **[plantilla-app-flutter](https://github.com/JoseDFabra/plantilla-app-flutter)** | Mobile starter that shares the NestJS backend and auth flow | Flutter · Dart |
 
 <sub>Most of my production work (ITM, Cocotienda) lives in private repositories. Happy to walk you through the code and architecture in an interview.</sub>
-
-## 📊 Activity
-
-<div align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoseDFabra&theme=github_dark" alt="GitHub stats"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JoseDFabra&theme=github_dark" alt="Most used languages"/>
-</div>
 
 ---
 
